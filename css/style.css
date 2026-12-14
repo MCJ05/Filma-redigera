@@ -10,6 +10,7 @@ body {
 /* HEADER */
 header {
     background-color: rgb(166, 166, 243);
+    padding: 1rem;
 }
 
 /* MAIN */
@@ -47,12 +48,12 @@ header {
 
 /* FOOTER */
 footer {
-    padding: 0 2rem;
+    padding: 1.5rem;
     background-color: rgb(166, 166, 243);
 }
 
 .footer-p {
-    line-height: 1.7;
+    line-height: 1;
 }
 
 /* TABLET */
