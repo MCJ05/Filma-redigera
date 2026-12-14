@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 body {
@@ -15,7 +16,7 @@ header {
 
 /* MAIN */
 .video-wrapper {
-    max-width: 315px;
+    max-width: 400px;
     aspect-ratio: 9 / 16;
     margin-inline: auto;
     margin-block: 1.5rem;
@@ -30,13 +31,15 @@ header {
 
 .question {
     font-weight: bold;
-    line-height: 1.7;
+    line-height: 1.5;
     max-width: 65ch;
+    font-size: 1.4rem;
 }
 
 .response {
-    line-height: 1.7;
+    line-height: 1.5;
     max-width: 65ch;
+    font-size: 1.2rem;
 }
 
 .box {
