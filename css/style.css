@@ -9,14 +9,23 @@ body {
 
 /* HEADER */
 header {
-    background-color: rgb(166, 166, 243);
+    background-color: rgb(218, 214, 203);
     padding: 1rem;
 }
 
 /* MAIN */
 .video-wrapper {
-    padding: 0 2rem;
-    align-items: center;
+    max-width: 315px;
+    aspect-ratio: 9 / 16;
+    margin-inline: auto;
+    margin-block: 1.5rem;
+}
+
+.video-wrapper iframe {
+    width: 100%;
+    height: 90%;
+    border: 0;
+    display: block;
 }
 
 .question {
@@ -32,24 +41,31 @@ header {
 
 .box {
     padding: 0 2rem;
+    
 }
  
 .grid-card1 {
-    padding-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 2rem;
+    background-color: rgb(166, 166, 243);
 }
 
 .grid-card2 {
-    padding-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 2rem;
+    background-color: rgb(166, 166, 243);
 }
 
 .grid-card3 {
-    padding-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 2rem;
+    background-color: rgb(166, 166, 243);
 }
 
 /* FOOTER */
 footer {
     padding: 1.5rem;
-    background-color: rgb(166, 166, 243);
+    background-color: rgb(218, 214, 203);
 }
 
 .footer-p {
