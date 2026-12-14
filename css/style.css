@@ -17,6 +17,17 @@ header {
     align-items: center;
 }
 
+.question {
+    font-weight: bold;
+    line-height: 1.7;
+    max-width: 65ch;
+}
+
+.response {
+    line-height: 1.7;
+    max-width: 65ch;
+}
+
 .box {
     padding: 0 2rem;
 }
