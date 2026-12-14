@@ -5,13 +5,14 @@
 body {
     margin: 0;
     background-color: rgb(209, 209, 255);
-    line-height: 1.5;
 }
 
+/* HEADER */
 header {
     background-color: rgb(166, 166, 243);
 }
 
+/* MAIN */
 .video-wrapper {
     padding: 0 2rem;
     align-items: center;
@@ -43,3 +44,17 @@ header {
 .grid-card3 {
     padding-bottom: 1rem;
 }
+
+/* FOOTER */
+footer {
+    padding: 0 2rem;
+    background-color: rgb(166, 166, 243);
+}
+
+.footer-p {
+    line-height: 1.7;
+}
+
+/* TABLET */
+
+/* DESKTOP */
