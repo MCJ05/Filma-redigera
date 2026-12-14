@@ -11,3 +11,24 @@ body {
 header {
     background-color: rgb(166, 166, 243);
 }
+
+.video-wrapper {
+    padding: 0 2rem;
+    align-items: center;
+}
+
+.box {
+    padding: 0 2rem;
+}
+ 
+.grid-card1 {
+    padding-bottom: 1rem;
+}
+
+.grid-card2 {
+    padding-bottom: 1rem;
+}
+
+.grid-card3 {
+    padding-bottom: 1rem;
+}
