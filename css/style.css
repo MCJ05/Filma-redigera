@@ -52,6 +52,7 @@ header {
     text-decoration: none;
     font-size: 1.5rem;
     display: block;
+    font-family: "Anton", sans-serif;
 }
 
 .topnav a.icon {
@@ -71,7 +72,6 @@ header {
     font-family: "Anton", sans-serif;
     font-weight: 400;
     font-style: normal;
- 
 }
 
 /* MAIN */
@@ -147,13 +147,20 @@ footer {
 
 /* TABLET */
 @media(min-width:801px) {
+    header {
+        background-color: rgb(218, 214, 203);
+    }
+
     .topnav {
         justify-content: flex-end;
         gap: 1rem;
     }
 
     .topnav .active {
-        display: none;
+        margin-right: auto;
+        color: black;
+        font-family: "Anton", sans-serif;
+        font-size: 2rem;
     }
 
     .topnav #myLinks {
@@ -161,12 +168,14 @@ footer {
         position: static;
         width: auto;
         gap: 30px;
-        background: none;
+        background-color: rgb(218, 214, 203);
+        padding: 1rem;
     }
 
     .topnav a {
         display: block;
         white-space: nowrap;
+        color: black;
     }
 
     .topnav a.icon {
