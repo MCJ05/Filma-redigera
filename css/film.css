@@ -7,15 +7,80 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+/* NAVIGATION */
+.anton-regular {
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.topnav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: rgb(218, 214, 203);
+    position: relative;
+    width: 100%;
+}
+
+.topnav .active {
+    margin-right: auto;
+    color: black;
+    font-family: "Anton", sans-serif;
+}
+
+.topnav #myLinks {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: auto;
+    width: 100%;
+    background-color: rgb(232, 231, 227);
+    z-index: 10;
+}
+
+.topnav a {
+    color: black;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 1.5rem;
+    display: block;
+    font-family: "Anton", sans-serif;
+}
+
+.topnav a.icon {
+    background: rgb(218, 214, 203);
+    display: block;
+    color: black;
+}
+
+.topnav a:hover {
+    background-color: rgb(164, 163, 161);
+    color: black;
+}
+
+.active {
+    background-color: rgb(218, 214, 203);
+    color: white;
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
 /* VIDEO BAKGRUNDEN */
 #bg-video {
     position: relative;
     right: 0;
     bottom: 0;
-    min-width: 10%;
+    min-width: 800px;
     min-height: 10%;
 }
-
+/*
+#bg.video2 {
+    display:;
+}
+*/ 
 /* MAIN */
 .container {
     position: fixed;
