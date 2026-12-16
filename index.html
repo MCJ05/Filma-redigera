@@ -4,7 +4,8 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width initial-scale=1.0">
         <title>Filma och redigera</title>
-        <link rel="stylesheet" href="css/style.css">   
+        <link rel="stylesheet" href="css/style.css">  
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> 
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&display=swap" rel="stylesheet">
@@ -12,14 +13,15 @@
     <body>
         <!--HEADETR-->
         <header>
-            <h1 class="anton-regular">FILM I WEBB</h1>
-            <div class="nav-header">
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Moment 3.1</a></li>
-                        <li><a href="film.html">Moment 3.2</a></li>
-                    </ul>
-                </nav>
+            <div class="topnav">
+                <a href="index.html" class="active">FILM I WEBB</a>
+                <div id="myLinks">
+                    <a href="index.html">Moment 3.1</a>
+                    <a href="film.html">Moment 3.2</a>
+                </div>
+                <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+                    <i class="fa fa-bars"></i>
+                </a>
             </div>  
         </header>
         <!--MAIN-->
