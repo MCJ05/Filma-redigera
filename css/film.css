@@ -84,15 +84,23 @@ body {
 /* MAIN */
 .container {
     position: fixed;
-    bottom: 0;
+    bottom: 8rem;
     background-color: rgba(0, 0, 0, 0.5);
     color: white;
+    align-items: center;
     width: 100%;
     padding: 1rem;
 }
 
 /* FOOTER */
+footer {
+    padding: 1.5rem;
+    background-color: rgb(218, 214, 203);
+}
 
+.footer-p {
+    line-height: 1;
+}
 
 /* TABLET */
 
