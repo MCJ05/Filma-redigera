@@ -47,3 +47,13 @@ Slutligen laddades den upp på YouTube som sedan kopplades till webbplatsen.
 3. Är den färdiga filmen tillgänglig? Vad hade kunnat göras för att göra den mer tillgänglig, 
 om så inte är fallet?
 ...
+Filmen eller videon är tillgänglig på det sättet att det finns undertext som beskriver vad som händer, 
+till exempel när det spelas bakgrundsmusik visar undertexten “[music]” eller “>> [music]”. 
+
+Den skulle kunna bli mer tillgänglig genom att lägga till en berättarröst som berättar vad som visas på 
+skärmen, när till exempel solnedgången visas på filmen kan berättarrösten berätta för tittaren vad som visas. 
+Det samma gäller för personer med hörselnedsättning som kräver syntolkning för att ta in vad som sägs eller 
+att det är musik som spelas. En annan sak som skulle göra den mer tillgänglig är att alltid ha undertexten 
+som visar samt att tittaren ska kunna välja vilket språk den vill ha undertexten på. Som tidigare nämnt finns 
+undertext som i mitt fall visas på engelska men det är bara när någon pratar och ibland under tiden som 
+bakgrundsmusiken spelas.
