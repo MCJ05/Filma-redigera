@@ -186,8 +186,7 @@ footer {
 @media(min-width: 1000px) {
     .video-wrapper {
         padding: 15px 25px;
-        padding: none;
-        max-width: min(500px, 6ovh);
+        max-width: 500px;
     }
     
     .video-wrapper iframe {
