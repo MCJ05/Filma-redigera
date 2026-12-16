@@ -23,16 +23,24 @@ header {
 .topnav {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
     background-color: rgb(218, 214, 203);
     position: relative;
+    width: 100%;
+}
+
+.topnav .active {
+    margin-right: auto;
+    color: black;
+    font-family: "Anton", sans-serif;
 }
 
 .topnav #myLinks {
     display: none;
     position: absolute;
     top: 100%;
-    left: 0;
+    right: 0;
+    left: auto;
     width: 100%;
     background-color: rgb(232, 231, 227);
     z-index: 10;
@@ -42,16 +50,14 @@ header {
     color: black;
     padding: 14px 16px;
     text-decoration: none;
-    font-size: 17px;
+    font-size: 1.5rem;
     display: block;
 }
 
 .topnav a.icon {
     background: rgb(218, 214, 203);
     display: block;
-    position: static;
-    right: 0;
-    top: 0;
+    color: black;
 }
 
 .topnav a:hover {
@@ -85,11 +91,7 @@ header {
     display: block;
 }
 
-h1 {
-    font-size: 2.5rem;
-}
-
-.box h2 {
+.box h1 {
     text-align: center;
     padding: 1rem;
     background-color: rgb(156, 172, 243);
@@ -144,8 +146,32 @@ footer {
 }
 
 /* TABLET */
-@media(max-width:800px) {
-   
+@media(min-width:801px) {
+    .topnav {
+        justify-content: flex-end;
+        gap: 1rem;
+    }
+
+    .topnav .active {
+        display: none;
+    }
+
+    .topnav #myLinks {
+        display: flex;
+        position: static;
+        width: auto;
+        gap: 30px;
+        background: none;
+    }
+
+    .topnav a {
+        display: block;
+        white-space: nowrap;
+    }
+
+    .topnav a.icon {
+        display: none;
+    }
 }
 
 /* DESKTOP */
