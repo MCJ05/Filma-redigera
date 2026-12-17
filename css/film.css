@@ -103,6 +103,41 @@ footer {
 }
 
 /* TABLET */
+@media(min-width:801px) {
+    header {
+        background-color: rgb(218, 214, 203);
+    }
 
+    .topnav {
+        justify-content: flex-end;
+        gap: 1rem;
+    }
+
+    .topnav .active {
+        margin-right: auto;
+        color: black;
+        font-family: "Anton", sans-serif;
+        font-size: 2rem;
+    }
+
+    .topnav #myLinks {
+        display: flex;
+        position: static;
+        width: auto;
+        gap: 30px;
+        background-color: rgb(218, 214, 203);
+        padding: 1rem;
+    }
+
+    .topnav a {
+        display: block;
+        white-space: nowrap;
+        color: black;
+    }
+
+    .topnav a.icon {
+        display: none;
+    }
+}
 
 /* DESKTOP */
