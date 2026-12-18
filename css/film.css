@@ -102,8 +102,8 @@ body {
     overflow: auto;
     height: 130%;
     padding: 1rem;
-    margin-left: 1rem;
-    margin-right: 1rem;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
     border-radius: 2rem;
 }
 
@@ -131,6 +131,10 @@ h2 {
 
 .container a:hover {
     color: #ffffff;
+}
+
+li {
+    font-size: 0.8rem;
 }
 
 /* FOOTER */
